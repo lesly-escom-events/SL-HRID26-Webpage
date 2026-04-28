@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The 4th HR WorkTech Summit Indonesia 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+
+<canvas id="ambient" aria-hidden="true"></canvas>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- ============================= NAV ============================= -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__brand" aria-label="HR WorkTech Summit Indonesia 2026">
+      <span class="nav__brand-img" role="img" aria-label="HR WorkTech Summit Indonesia 2026"></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#topics">Topics</a>
+      <a href="#demographics">Audience</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#venue">Venue</a>
+      <a href="#sponsors">Sponsor</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav__cta">
+      <span>Register Interest</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <button class="nav__burger" aria-label="Menu" id="burger">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================= HERO ============================= -->
+<section class="hero" id="home">
+  <div class="hero__visual" aria-hidden="true">
+    <div class="hero__video">
+      <iframe class="hero__yt"
+        src="https://www.youtube.com/embed/Sklc_fQBmcs?autoplay=1&mute=1&loop=1&playlist=Sklc_fQBmcs&controls=0&showinfo=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3&disablekb=1"
+        title="Background"
+        frameborder="0"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        allowfullscreen></iframe>
+      <div class="hero__ambient">
+        <span class="hero__orb hero__orb--1"></span>
+        <span class="hero__orb hero__orb--2"></span>
+        <span class="hero__orb hero__orb--3"></span>
+        <div class="hero__grid-bg"></div>
+        <div class="hero__scan"></div>
+      </div>
+    </div>
+    <div class="hero__video-tint"></div>
+    <div class="hero__vignette"></div>
+  </div>
+
+  <div class="hero__content">
+    <div class="hero__meta">
+      <span class="eyebrow">Indonesia · 4th Edition · HR & WorkTech</span>
+      <span class="hero__divider"></span>
+      <span class="eyebrow">AYANA Midplaza · Jakarta</span>
+    </div>
+
+    <h1 class="hero__title">
+      <span class="hero__typeword">
+        <span id="typewriter" aria-live="polite">Where</span><span class="caret">|</span>
+      </span>
+      <span class="hero__rest">Technology</span>
+      <span class="hero__rest hero__rest--accent">Elevates Humanity.</span>
+    </h1>
+
+    <p class="hero__event">
+      The 4<span class="hero__sup">th</span> HR WorkTech Summit Indonesia <span class="hero__year">2026</span>
+    </p>
+
+    <div class="hero__datebar-grid">
+      <div class="hero__datebar glass">
+        <div class="hero__datebar-item">
+          <span class="eyebrow eyebrow--dim">Date</span>
+          <span class="hero__datebar-v">19 November 2026</span>
+        </div>
+        <span class="hero__datebar-sep"></span>
+        <div class="hero__datebar-item">
+          <span class="eyebrow eyebrow--dim">Venue</span>
+          <span class="hero__datebar-v">AYANA Midplaza Jakarta</span>
+        </div>
+      </div>
+
+      <div class="countdown">
+        <div class="countdown__cell"><span class="countdown__v" data-u="d">000</span><span class="countdown__l">Days</span></div>
+        <div class="countdown__cell"><span class="countdown__v" data-u="h">00</span><span class="countdown__l">Hours</span></div>
+        <div class="countdown__cell"><span class="countdown__v" data-u="m">00</span><span class="countdown__l">Minutes</span></div>
+        <div class="countdown__cell"><span class="countdown__v" data-u="s">00</span><span class="countdown__l">Seconds</span></div>
+      </div>
+    </div>
+
+    <div class="hero__ctas">
+      <a href="#contact" class="btn-lux btn-lux--solid">
+        <span>Register Now</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#sponsors" class="btn-lux btn-lux--ghost">
+        <span>Become a Sponsor</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <span class="eyebrow eyebrow--dim">Scroll</span>
+    <span class="hero__scroll-line"></span>
+  </div>
+</section>
+
+<!-- ============================= ABOUT + STATS ============================= -->
+<section class="about" id="about">
+  <div class="section-head">
+    <span class="section-num">/ 01</span>
+    <span class="eyebrow eyebrow--accent">About the Event</span>
+  </div>
+
+  <h2 class="section-title section-title--wide about__title">
+    The Must-Attend Summit for HR Professionals in <span class="grad-text">Indonesia</span>.
+  </h2>
+
+  <div class="about__grid">
+    <div class="about__copy">
+      <p class="lead">
+        The 4<sup>th</sup> HR WorkTech Summit Indonesia 2026 is Southeast Asia&rsquo;s premier convergence of <em>HRBP leaders, CHROs, Workplace Directors, and AI in Workplace pioneers</em> &mdash; uniting 300+ C-suite decision-makers from Indonesia&rsquo;s most influential enterprises and Asia&rsquo;s innovative organizations.
+      </p>
+      <p>
+        This event transcends traditional conferences, blending thought leadership with a mini-exhibition showcasing cutting-edge solutions that redefine the future of work. In a world increasingly defined by AI innovations, automation, and digital transformation, this summit will focus on data-driven talent management, AI in recruitment and employee retention, and smart technologies that enhance the employee experience in hybrid and remote environments.
+      </p>
+      <p>
+        Join us in Jakarta to engage in forward-thinking discussions, explore the cutting-edge solutions transforming the HR landscape, and network with industry leaders who are defining the future of work.
+      </p>
+
+      <div class="about__meta">
+        <div>
+          <span class="eyebrow">Format</span>
+          <span>Single-day · Keynote · Panels · Mini-Exhibition</span>
+        </div>
+        <div>
+          <span class="eyebrow">Audience</span>
+          <span>CHROs · HRBP · CXOs · Workplace Directors</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about__media" aria-hidden="true">
+      <div class="media-frame glass-3d">
+        <div class="slideshow" id="aboutSlideshow">
+          <img class="slideshow__img is-active" src="assets/about-1.png" alt="" />
+          <img class="slideshow__img" src="assets/about-2.png" alt="" />
+          <img class="slideshow__img" src="assets/about-3.png" alt="" />
+          <img class="slideshow__img" src="assets/about-4.png" alt="" />
+          <img class="slideshow__img" src="assets/about-5.png" alt="" />
+          <img class="slideshow__img" src="assets/about-6.png" alt="" />
+        </div>
+        <div class="slideshow__dots" id="slideshowDots"></div>
+        <div class="media-frame__overlay"></div>
+        <div class="media-frame__label">
+          <span class="eyebrow eyebrow--invert">2025 · Recap</span>
+          <span class="media-frame__cap">A Glimpse at the 2025 Event</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="stats__item glass-stat" data-count="300" data-suffix="+">
+      <span class="stats__num">0</span>
+      <span class="stats__lbl">Senior Mgmt Delegates</span>
+    </div>
+    <div class="stats__item glass-stat" data-count="68" data-suffix="%+">
+      <span class="stats__num">0</span>
+      <span class="stats__lbl">C-Level Executives</span>
+    </div>
+    <div class="stats__item glass-stat" data-count="200" data-suffix="+">
+      <span class="stats__num">0</span>
+      <span class="stats__lbl">Leading Companies</span>
+    </div>
+    <div class="stats__item glass-stat" data-count="30" data-suffix="+">
+      <span class="stats__num">0</span>
+      <span class="stats__lbl">Speakers</span>
+    </div>
+    <div class="stats__item glass-stat" data-count="10" data-suffix="+">
+      <span class="stats__num">0</span>
+      <span class="stats__lbl">Event Partners</span>
+    </div>
+    <div class="stats__item glass-stat" data-count="10" data-suffix="+">
+      <span class="stats__num">0</span>
+      <span class="stats__lbl">Solution Providers</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= TOPICS ============================= -->
+<section class="topics" id="topics">
+  <div class="section-head">
+    <span class="section-num">/ 02</span>
+    <span class="eyebrow eyebrow--accent">Key Topics</span>
+  </div>
+  <h2 class="section-title section-title--wide">
+    Eight themes shaping the future of <span class="grad-text">work in Indonesia</span>.
+  </h2>
+
+  <div class="topics__grid">
+    <article class="topic-card topic-card--fold glass-3d">
+      <span class="topic-card__n">01</span>
+      <h3 class="topic-card__t">Next-Gen HR Technologies</h3>
+      <p class="topic-card__d">Modern HR platforms, agentic copilots, and the new operating system of work.</p>
+    </article>
+    <article class="topic-card topic-card--fold glass-3d">
+      <span class="topic-card__n">02</span>
+      <h3 class="topic-card__t">AI in Talent Optimization</h3>
+      <p class="topic-card__d">Analytics, prediction, and decision-support across the employee lifecycle.</p>
+    </article>
+    <article class="topic-card topic-card--fold glass-3d">
+      <span class="topic-card__n">03</span>
+      <h3 class="topic-card__t">Employee Wellbeing in Digital Workplaces</h3>
+      <p class="topic-card__d">Performance and mental health in AI-enabled, always-on environments.</p>
+    </article>
+    <article class="topic-card topic-card--fold glass-3d">
+      <span class="topic-card__n">04</span>
+      <h3 class="topic-card__t">Building Resilience in Organizations</h3>
+      <p class="topic-card__d">Designing for change, uncertainty, and continuous transformation.</p>
+    </article>
+    <article class="topic-card topic-card--fold glass-3d">
+      <span class="topic-card__n">05</span>
+      <h3 class="topic-card__t">Digital Transformation in L&amp;D</h3>
+      <p class="topic-card__d">Reimagining learning &mdash; immersive, on-demand, and outcome-driven.</p>
+    </article>
+    <article class="topic-card topic-card--fold glass-3d">
+      <span class="topic-card__n">06</span>
+      <h3 class="topic-card__t">Driving Diversity with Technology</h3>
+      <p class="topic-card__d">Inclusive design, bias mitigation, and equitable employee experience.</p>
+    </article>
+    <article class="topic-card topic-card--fold glass-3d">
+      <span class="topic-card__n">07</span>
+      <h3 class="topic-card__t">Agility in the Hybrid Workplace</h3>
+      <p class="topic-card__d">Operating models that flex with people, place, and pace of change.</p>
+    </article>
+    <article class="topic-card topic-card--fold glass-3d">
+      <span class="topic-card__n">08</span>
+      <h3 class="topic-card__t">Reskilling and Upskilling for the AI Era</h3>
+      <p class="topic-card__d">From job redesign to enterprise-wide capability building &mdash; readying the workforce for AI-augmented work.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============================= DEMOGRAPHICS ============================= -->
+<section class="demographics" id="demographics">
+  <div class="section-head">
+    <span class="section-num">/ 03</span>
+    <span class="eyebrow eyebrow--accent">Attendee Demography</span>
+  </div>
+  <h2 class="section-title section-title--wide">
+    In 2025, the summit hosted <span class="grad-text">500+ delegates from 280+ companies</span>.
+  </h2>
+
+  <div class="demo__grid">
+    <div class="demo__card glass-3d">
+      <span class="eyebrow eyebrow--accent">By Geography</span>
+      <ul class="demo__list">
+        <li><span class="demo__bar" style="--p:75%"></span><span class="demo__lbl">Indonesia</span><span class="demo__pct">75%</span></li>
+        <li><span class="demo__bar" style="--p:10%"></span><span class="demo__lbl">Singapore</span><span class="demo__pct">10%</span></li>
+        <li><span class="demo__bar" style="--p:4%"></span><span class="demo__lbl">India</span><span class="demo__pct">4%</span></li>
+        <li><span class="demo__bar" style="--p:4%"></span><span class="demo__lbl">Europe / USA</span><span class="demo__pct">4%</span></li>
+        <li><span class="demo__bar" style="--p:3%"></span><span class="demo__lbl">Rest of ASEAN</span><span class="demo__pct">3%</span></li>
+        <li><span class="demo__bar" style="--p:3%"></span><span class="demo__lbl">China</span><span class="demo__pct">3%</span></li>
+        <li><span class="demo__bar" style="--p:1%"></span><span class="demo__lbl">Others</span><span class="demo__pct">1%</span></li>
+      </ul>
+    </div>
+
+    <div class="demo__card glass-3d">
+      <span class="eyebrow eyebrow--accent">By Job Title</span>
+      <ul class="demo__chips">
+        <li>CEOs / CXOs</li>
+        <li>CHRO / HRBP / HR Directors</li>
+        <li>HR Analytics Managers</li>
+        <li>Digital / IT / ICT Directors</li>
+        <li>People Operations Managers</li>
+        <li>Employee Experience Specialists</li>
+        <li>Digital Transformation Heads</li>
+        <li>Talent Acquisition Specialists</li>
+        <li>Training &amp; Development Managers</li>
+        <li>Employee Relations Managers</li>
+      </ul>
+    </div>
+
+    <div class="demo__card glass-3d">
+      <span class="eyebrow eyebrow--accent">By Business Nature</span>
+      <ul class="demo__chips">
+        <li>Banking &amp; Financial Services</li>
+        <li>IT, BPO &amp; Business Services</li>
+        <li>Retail, eCommerce, Logistics</li>
+        <li>Manufacturing / Logistics</li>
+        <li>Real Estate &amp; Developers</li>
+        <li>Tourism &amp; Hospitality</li>
+        <li>Agriculture, Food &amp; Beverages</li>
+        <li>Public Services</li>
+        <li>Energy</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= SPEAKERS ============================= -->
+<section class="speakers" id="speakers">
+  <div class="section-head">
+    <span class="section-num">/ 04</span>
+    <span class="eyebrow eyebrow--accent">2025 Speakers</span>
+  </div>
+  <div class="speakers__head">
+    <h2 class="section-title section-title--wide">
+      Voices shaping <span class="grad-text">Indonesia&rsquo;s future of work</span>.
+    </h2>
+    <p class="speakers__sub">
+      A snapshot of the CHROs, CHCOs and people-leaders who joined us in 2025. The 2026 line-up is being curated now.
+    </p>
+  </div>
+
+  <div class="speakers__grid" id="speakersGrid"></div>
+  <div class="speakers__toggle-wrap">
+    <button class="speakers__toggle" id="speakersToggle" aria-expanded="false">
+      <span class="speakers__toggle-label">Show all speakers</span>
+      <span class="speakers__toggle-icon" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+      </span>
+    </button>
+  </div>
+</section>
+
+<!-- ============================= AGENDA ============================= -->
+<section class="agenda" id="agenda">
+  <div class="section-head">
+    <span class="section-num">/ 05</span>
+    <span class="eyebrow eyebrow--accent">Event Agenda</span>
+  </div>
+  <div class="agenda__head">
+    <h2 class="section-title section-title--wide">
+      One day. <span class="grad-text">Five panels.</span> Six tech talks.
+    </h2>
+    <div class="agenda__meta">
+      <span class="eyebrow eyebrow--dim">Thursday</span>
+      <span class="agenda__date">19 November 2026</span>
+      <span class="agenda__dot"></span>
+      <span class="eyebrow eyebrow--dim">Jakarta</span>
+    </div>
+  </div>
+
+  <div class="agenda__format glass">
+    <span class="eyebrow eyebrow--accent">Event Format</span>
+    <div class="agenda__format-row">
+      <span class="format-pill">Keynote Speech</span>
+      <span class="format-pill">Panel Discussion</span>
+      <span class="format-pill">Match &amp; Meet</span>
+      <span class="format-pill">Booth Visiting</span>
+      <span class="format-pill">Standing Buffet</span>
+      <span class="format-pill">Lucky Draw</span>
+    </div>
+  </div>
+
+  <div class="agenda__timeline" id="agendaTimeline"></div>
+</section>
+
+<!-- ============================= VENUE ============================= -->
+<section class="venue" id="venue">
+  <div class="section-head">
+    <span class="section-num">/ 06</span>
+    <span class="eyebrow eyebrow--accent">Venue &amp; Floorplan</span>
+  </div>
+  <h2 class="section-title section-title--wide">
+    AYANA Midplaza Jakarta &mdash; <span class="grad-text">in the heart of the CBD</span>.
+  </h2>
+
+  <div class="venue__grid">
+    <div class="venue__copy">
+      <p class="lead">
+        Located in the heart and soul of Jakarta&rsquo;s bustling Central Business District, AYANA Midplaza is a mere 60-minute drive from Soekarno-Hatta International Airport and 2km from Plaza Indonesia.
+      </p>
+      <p>
+        Exquisitely designed to satisfy even the most discerning holiday or corporate traveler, AYANA Midplaza is your premier business lifestyle hotel.
+      </p>
+      <ul class="venue__lines">
+        <li><span class="eyebrow">Address</span>Jl. Jenderal Sudirman No. Kav 10–11, RT.10/RW.11, Karet Tengsin, Tanah Abang, Jakarta Pusat 10220, Indonesia</li>
+        <li><span class="eyebrow">Airport</span>~60 minutes from Soekarno-Hatta International</li>
+        <li><span class="eyebrow">Booth</span>3 × 2 m (6 sqm) raw space with desk, electricity, 3 chairs</li>
+      </ul>
+    </div>
+
+    <div class="venue__map glass-3d">
+      <div class="venue__map-head">
+        <span class="eyebrow eyebrow--accent">Floorplan (draft)</span>
+        <span class="venue__map-dim">30.4 m × 14.8 m</span>
+      </div>
+      <div class="venue__map-grid">
+        <div class="vm vm--stage">Stage</div>
+        <div class="vm vm--seats">Audience Seats</div>
+        <div class="vm vm--seats">Audience Seats</div>
+        <div class="vm vm--coffee">Coffee / Tea</div>
+        <div class="vm vm--coffee">Coffee / Tea</div>
+        <div class="vm vm--coffee">Coffee / Tea</div>
+        <div class="vm vm--booth"><span>01</span><b>Reserved</b></div>
+        <div class="vm vm--booth"><span>02</span><b>Available</b></div>
+        <div class="vm vm--booth"><span>03</span><b>Available</b></div>
+        <div class="vm vm--booth"><span>04</span><b>Available</b></div>
+        <div class="vm vm--booth"><span>05</span><b>Available</b></div>
+        <div class="vm vm--booth"><span>06</span><b>Reserved</b></div>
+        <div class="vm vm--booth"><span>07</span><b>Available</b></div>
+        <div class="vm vm--booth"><span>08</span><b>Available</b></div>
+        <div class="vm vm--booth"><span>09</span><b>Available</b></div>
+        <div class="vm vm--booth"><span>10</span><b>Available</b></div>
+        <div class="vm vm--lunch">Lunch Buffet Area</div>
+        <div class="vm vm--reception">Reception Desk · Entrance</div>
+      </div>
+      <div class="venue__map-legend">
+        <span><i class="legend legend--av"></i>Available</span>
+        <span><i class="legend legend--rs"></i>Reserved</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= SPONSORS ============================= -->
+<section class="sponsors" id="sponsors">
+  <div class="section-head">
+    <span class="section-num">/ 07</span>
+    <span class="eyebrow eyebrow--accent">Sponsorship Plans</span>
+  </div>
+  <h2 class="section-title section-title--wide">
+    Choose how you show up &mdash; <span class="grad-text">attend, exhibit, or lead.</span>
+  </h2>
+
+  <!-- Why sponsor -->
+  <div class="why-grid">
+    <div class="why glass-3d"><span class="why__n">01</span><h4>Showcase</h4><p>Position your brand at the forefront of a rapidly growing market.</p></div>
+    <div class="why glass-3d"><span class="why__n">02</span><h4>Reach</h4><p>An audience of decision-makers from Asia&rsquo;s HR and WorkTech community.</p></div>
+    <div class="why glass-3d"><span class="why__n">03</span><h4>Meet</h4><p>Conduct meetings with current clients and seek out new business partnerships.</p></div>
+    <div class="why glass-3d"><span class="why__n">04</span><h4>Relationship</h4><p>Build and strengthen relationships with current and future customers.</p></div>
+    <div class="why glass-3d"><span class="why__n">05</span><h4>Generate</h4><p>Generate new sales leads from local and international decision-makers.</p></div>
+    <div class="why glass-3d"><span class="why__n">06</span><h4>Promote</h4><p>Promote your products to a professional, focused and selected audience.</p></div>
+    <div class="why glass-3d"><span class="why__n">07</span><h4>Sell</h4><p>Sell directly to the decision-makers and project owners during the event.</p></div>
+  </div>
+
+  <!-- Sponsor tiers -->
+  <div class="pkg-grid">
+    <article class="pkg pkg--gold glass-3d">
+      <div class="pkg__head">
+        <span class="eyebrow eyebrow--accent">Gold Sponsor</span>
+        <h3 class="pkg__t">Speaking + Booth</h3>
+      </div>
+      <div class="pkg__price">
+        <span class="pkg__amount">US$ 9,900</span>
+      </div>
+      <ul class="pkg__list">
+        <li>Full Branding / Promotion</li>
+        <li>Propose your &ldquo;Attendee Wishlist&rdquo;</li>
+        <li>Insertion Page × 2</li>
+        <li>Set up your banner</li>
+        <li>20-min speaking slot</li>
+        <li>6 sqm exhibiting booth</li>
+        <li>3 Delegate Passes</li>
+        <li>Full event materials</li>
+        <li>Delegate Contact List</li>
+      </ul>
+      <button class="btn-lux btn-lux--accent" data-modal="gold">
+        <span>View Sponsor Details</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </article>
+
+    <article class="pkg glass-3d">
+      <div class="pkg__head">
+        <span class="eyebrow">Silver Sponsor</span>
+        <h3 class="pkg__t">Speaking Only</h3>
+      </div>
+      <div class="pkg__price">
+        <span class="pkg__amount">US$ 6,900</span>
+      </div>
+      <ul class="pkg__list">
+        <li>Full Branding / Promotion</li>
+        <li>Propose your &ldquo;Attendee Wishlist&rdquo;</li>
+        <li>Insertion Page × 1</li>
+        <li>Set up your banner</li>
+        <li>20-min speaking slot</li>
+        <li>2 Delegate Passes</li>
+        <li>Full event materials</li>
+        <li>Delegate Contact List</li>
+      </ul>
+      <button class="btn-lux btn-lux--ghost" data-modal="silver">
+        <span>View Sponsor Details</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </article>
+
+    <article class="pkg glass-3d">
+      <div class="pkg__head">
+        <span class="eyebrow">Exhibitor Sponsor</span>
+        <h3 class="pkg__t">Booth Only</h3>
+      </div>
+      <div class="pkg__price">
+        <span class="pkg__amount">US$ 5,900</span>
+      </div>
+      <ul class="pkg__list">
+        <li>Full Branding / Promotion</li>
+        <li>Propose your &ldquo;Attendee Wishlist&rdquo;</li>
+        <li>Insertion Page × 1</li>
+        <li>6 sqm exhibiting booth</li>
+        <li>2 Delegate Passes</li>
+        <li>Full event materials</li>
+        <li>Delegate Contact List</li>
+      </ul>
+      <button class="btn-lux btn-lux--ghost" data-modal="exhibitor">
+        <span>View Sponsor Details</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </article>
+  </div>
+
+  <!-- Custom packages -->
+  <div class="custom-pkg">
+    <span class="eyebrow eyebrow--accent">Other Customizable Packages</span>
+    <div class="custom-pkg__row">
+      <div class="custom-pkg__item glass">
+        <h4>Dinner Sponsor</h4>
+        <p>Invite your wish-list delegates on a private dinner, hosted in the name of your company.</p>
+      </div>
+      <div class="custom-pkg__item glass">
+        <h4>Workshop Sponsor</h4>
+        <p>Invite your selected potential clients to a private, closed-door workshop presentation.</p>
+      </div>
+      <div class="custom-pkg__item glass">
+        <h4>Lanyard Sponsor</h4>
+        <p>Have your company logo printed on event lanyards and materials to maximize brand exposure.</p>
+      </div>
+      <div class="custom-pkg__item glass">
+        <h4>One-on-One Meetings</h4>
+        <p>Conduct private meetings with your selected delegates &mdash; your wish-list, our matchmaking.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Who Should Sponsor -->
+  <div class="who-sponsor">
+    <span class="eyebrow eyebrow--accent">Who Should Sponsor / Exhibit</span>
+    <div class="who-sponsor__grid">
+      <span class="who-pill">HR Consulting</span>
+      <span class="who-pill">Training &amp; Skill Development</span>
+      <span class="who-pill">Workplace Solutions</span>
+      <span class="who-pill">Video, AR / VR &amp; Experience Mgmt</span>
+      <span class="who-pill">HR Analytics Software</span>
+      <span class="who-pill">Talent / Performance Management</span>
+      <span class="who-pill">Digital Workplace Solutions</span>
+      <span class="who-pill">HR Content &amp; Document Mgmt</span>
+      <span class="who-pill">AI &amp; Agentic AI Solutions</span>
+      <span class="who-pill">Hybrid WFM, AI, Automation</span>
+      <span class="who-pill">Human Capital Software</span>
+      <span class="who-pill">Other HR / Workplace Solutions</span>
+      <span class="who-pill">Digital Collaboration Tools</span>
+      <span class="who-pill">Employee Wellness Platforms</span>
+      <span class="who-pill">HR Case Management</span>
+      <span class="who-pill">Hiring, Recruitment &amp; Onboarding</span>
+      <span class="who-pill">Payroll &amp; Compensation</span>
+      <span class="who-pill">Time &amp; Task Management</span>
+    </div>
+  </div>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-label="Sample of recent attendees">
+    <div class="marquee__track" id="marqueeTrack"></div>
+  </div>
+</section>
+
+<!-- ============================= TESTIMONIALS ============================= -->
+<section class="testi">
+  <div class="section-head">
+    <span class="section-num">/ 08</span>
+    <span class="eyebrow eyebrow--accent">Testimonials</span>
+  </div>
+  <div class="testi__grid">
+    <figure class="testi__card glass-3d">
+      <blockquote>
+        Thank you so much for your help from the pre-event phase until now. My sales team felt that this event went really well. The floor plan was great, leading to a lot of engagement at the booth. We received higher traffic than usual!
+      </blockquote>
+      <figcaption>
+        <span class="testi__name">goFluent</span>
+        <span class="testi__role">2025 Event Partner</span>
+      </figcaption>
+    </figure>
+    <figure class="testi__card glass-3d">
+      <blockquote>
+        Overall, we found the event to be very insightful and well-organized. Thank you and your team for putting together such a great summit. We look forward to hearing about your future events.
+      </blockquote>
+      <figcaption>
+        <span class="testi__name">ELSA</span>
+        <span class="testi__role">2025 Event Partner</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================= CONTACT ============================= -->
+<section class="faq" id="contact">
+  <div class="section-head">
+    <span class="section-num">/ 09</span>
+    <span class="eyebrow eyebrow--accent">Contact</span>
+  </div>
+
+  <div class="faq__grid">
+    <div class="faq__col faq__col--questions">
+      <h2 class="section-title">Questions, answered.</h2>
+
+      <div class="faq__cols">
+        <div class="accordion" id="accordion">
+          <details class="acc">
+            <summary>
+              <span class="acc__q">Where and when is the summit held?</span>
+              <span class="acc__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__a">
+              19 November 2026 at AYANA Midplaza Jakarta Hotel, in the heart of Jakarta&rsquo;s Central Business District. Doors open at 09:00 WIB.
+            </div>
+          </details>
+          <details class="acc">
+            <summary>
+              <span class="acc__q">Who should attend?</span>
+              <span class="acc__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__a">
+              CHROs, HR Directors, HRBP leaders, People &amp; Culture VPs, Workplace and Employee-Experience Directors, Talent Acquisition leads, plus CXO sponsors of HR transformation.
+            </div>
+          </details>
+          <details class="acc">
+            <summary>
+              <span class="acc__q">What does the program look like?</span>
+              <span class="acc__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__a">
+              Keynote, five panel discussions, six tech talks, a mini-exhibition, Match &amp; Meet networking, standing buffet lunch, and a closing Lucky Draw. An optional sponsor-hosted dinner runs 18:00&ndash;20:00.
+            </div>
+          </details>
+          <details class="acc">
+            <summary>
+              <span class="acc__q">Is lunch included?</span>
+              <span class="acc__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__a">
+              Yes &mdash; standing buffet lunch, plus morning and afternoon tea breaks and all-day refreshments.
+            </div>
+          </details>
+        </div>
+
+        <div class="accordion">
+          <details class="acc">
+            <summary>
+              <span class="acc__q">How do I sponsor or exhibit?</span>
+              <span class="acc__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__a">
+              Three core tiers (Gold US$ 9,900 · Silver US$ 6,900 · Exhibitor US$ 5,900) plus customizable Dinner, Workshop, Lanyard and One-on-One packages. Contact Ashley Liu, Project Head, to design yours.
+            </div>
+          </details>
+          <details class="acc">
+            <summary>
+              <span class="acc__q">Are speaking slots available?</span>
+              <span class="acc__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__a">
+              A limited number of 20-minute speaking slots are available via the Gold and Silver tiers. Contact Fauziah, Lead Conference Producer, to discuss agenda placement and topic fit.
+            </div>
+          </details>
+          <details class="acc">
+            <summary>
+              <span class="acc__q">What does the booth include?</span>
+              <span class="acc__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__a">
+              Each 3 × 2 m (6 sqm) booth is raw space &mdash; the organizer provides a desk, three chairs, and electricity. Booths are typically located in the foyer or at the back of the ballroom.
+            </div>
+          </details>
+          <details class="acc">
+            <summary>
+              <span class="acc__q">What is the post-event report?</span>
+              <span class="acc__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="acc__a">
+              Event photos, video files, the booklet, a PDF report, the delegate list, and partial copies of speaker presentations (subject to author approval). Delivered within two weeks of the event.
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq__col faq__col--contact">
+      <div class="contact-head">
+        <span class="eyebrow eyebrow--accent">Get in touch</span>
+        <h3 class="contact-head__t">Two leads. One summit.</h3>
+      </div>
+
+      <div class="contact-card glass-3d">
+        <div class="contact-card__role">
+          <div class="contact-card__photo contact-card__photo--ph">F</div>
+          <div class="contact-card__role-text">
+            <span class="eyebrow">Speaking &amp; Partnership</span>
+            <h4 class="contact-card__name">Fauziah</h4>
+            <span class="contact-card__title">Lead Conference Producer</span>
+          </div>
+        </div>
+        <div class="contact-card__lines">
+          <a href="https://wa.me/6282199004901" target="_blank" rel="noopener" class="contact-card__line">
+            <span class="eyebrow eyebrow--dim">M</span>
+            <span>+62 821 9900 4901 &middot; WhatsApp</span>
+          </a>
+          <a href="mailto:fauziah@escom-events.com" class="contact-card__line">
+            <span class="eyebrow eyebrow--dim">E</span>
+            <span>fauziah@escom-events.com</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-card glass-3d">
+        <div class="contact-card__role">
+          <div class="contact-card__photo contact-card__photo--ph">A</div>
+          <div class="contact-card__role-text">
+            <span class="eyebrow">Sponsorship &amp; Exhibition</span>
+            <h4 class="contact-card__name">Ashley Liu</h4>
+            <span class="contact-card__title">Project Head</span>
+          </div>
+        </div>
+        <div class="contact-card__lines">
+          <a href="https://wa.me/8613666151883" target="_blank" rel="noopener" class="contact-card__line">
+            <span class="eyebrow eyebrow--dim">M</span>
+            <span>+86 136 6615 1883 &middot; WhatsApp</span>
+          </a>
+          <a href="mailto:ashley.liu@escom-events.com" class="contact-card__line">
+            <span class="eyebrow eyebrow--dim">E</span>
+            <span>ashley.liu@escom-events.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__brand">
+      <img src="assets/summit-logo.png" alt="HR WorkTech Summit Indonesia 2026" class="foot__logo" />
+      <p class="foot__tag">
+        Where Technology Elevates Humanity. The HR WorkTech Summit is a series of business-leadership summits produced by Escom Events across Southeast Asia.
+      </p>
+    </div>
+
+    <div class="foot__org">
+      <span class="eyebrow eyebrow--dim">Organized by</span>
+      <div class="foot__org-row">
+        <img src="assets/escom-logo.png" alt="Escom Events" class="foot__escom" />
+        <p class="foot__org-copy">
+          Escom Events is the leading B2B Conference and Exhibition organizer in Southeast Asia &mdash; presenting 50+ large-scale conferences and exhibitions each year across Cybersecurity, Banking, Transportation, Healthcare, IT &amp; Digital Transformation, Retail &amp; eCommerce, Clean Energy, Manufacturing, and more.
+          <a href="https://escom-events.com/" class="link" target="_blank" rel="noopener">escom-events.com &rarr;</a>
+        </p>
+      </div>
+
+      <div class="foot__social">
+        <div class="foot__social-block">
+          <span class="eyebrow eyebrow--dim">Follow us on LinkedIn</span>
+          <a href="https://sg.linkedin.com/company/escomevents" target="_blank" rel="noopener" class="social-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8h4.56v14H.22V8zm7.72 0h4.37v1.92h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 6.99V22h-4.56v-6.29c0-1.5-.03-3.43-2.09-3.43-2.09 0-2.41 1.63-2.41 3.32V22H7.94V8z"/></svg>
+            <span>@escomevents</span>
+          </a>
+        </div>
+
+        <div class="foot__social-block">
+          <span class="eyebrow eyebrow--dim">Share on</span>
+          <div class="share-row">
+            <a href="#" class="share-btn" data-share="linkedin" aria-label="Share on LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8h4.56v14H.22V8zm7.72 0h4.37v1.92h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 6.99V22h-4.56v-6.29c0-1.5-.03-3.43-2.09-3.43-2.09 0-2.41 1.63-2.41 3.32V22H7.94V8z"/></svg>
+            </a>
+            <a href="#" class="share-btn" data-share="x" aria-label="Share on X">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="share-btn" data-share="facebook" aria-label="Share on Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.407 24 24 23.407 24 22.676V1.325C24 .593 23.407 0 22.675 0"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="rule rule--invert" />
+
+  <div class="foot__bottom">
+    <span class="page-no">© 2026 Escom Events · All rights reserved.</span>
+    <div class="foot__legal">
+      <a href="#" class="link">Terms</a>
+      <a href="#" class="link">Privacy Policy</a>
+      <a href="#" class="link">Code of Conduct</a>
+    </div>
+    <button class="foot__top-btn" id="scrollTop" aria-label="Back to top">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      <span>Back to top</span>
+    </button>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal__back"></div>
+  <div class="modal__card glass-3d" role="dialog" aria-modal="true">
+    <button class="modal__close" aria-label="Close">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal__body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="data.js?v=13"></script>
+<script src="app.js?v=13"></script>
+</body>
+</html>
